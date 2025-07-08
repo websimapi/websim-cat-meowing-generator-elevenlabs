@@ -114,7 +114,7 @@ class CatMeowingGenerator {
                     'xi-api-key': this.apiKey
                 },
                 body: JSON.stringify({
-                    text: `*purr* *meow* ${text} *meow meow* *purr*`,
+                    text: text,
                     model_id: 'eleven_monolingual_v1',
                     voice_settings: {
                         stability: 0.5,
@@ -162,7 +162,7 @@ class CatMeowingGenerator {
 
         const link = document.createElement('a');
         link.href = this.currentAudioUrl;
-        link.download = `cat-meowing-${Date.now()}.mp3`;
+        link.download = `speech-${Date.now()}.mp3`;
         document.body.appendChild(link);
         link.click();
         document.body.removeChild(link);
@@ -245,4 +245,3 @@ class CatMeowingGenerator {
 document.addEventListener('DOMContentLoaded', () => {
     new CatMeowingGenerator();
 });
-

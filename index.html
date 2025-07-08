@@ -3,14 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cat Meowing Generator - ElevenLabs</title>
+    <title>Speech Generator - ElevenLabs</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
     <div class="container">
         <header>
-            <h1>🐱 Cat Meowing Generator</h1>
-            <p>Generate realistic cat meowing sounds using ElevenLabs AI</p>
+            <h1>🗣️ Speech Generator</h1>
+            <p>Generate realistic human speech using ElevenLabs AI</p>
         </header>
 
         <div class="form-section">
@@ -21,8 +21,8 @@
             </div>
 
             <div class="generation-section">
-                <label for="textInput">Text to convert to cat meowing:</label>
-                <textarea id="textInput" placeholder="Enter text that will be converted to cat meowing sounds..." rows="4">Meow meow, I'm a hungry cat! Feed me please!</textarea>
+                <label for="textInput">Text to convert to speech:</label>
+                <textarea id="textInput" placeholder="Enter the text you want to convert to speech..." rows="4">Hello there! This is a test of the speech generation system.</textarea>
                 
                 <div class="voice-selection">
                     <label for="voiceSelect">Voice:</label>
@@ -33,7 +33,7 @@
 
                 <div class="controls">
                     <button id="generateBtn" class="generate-btn">
-                        <span class="btn-text">Generate Cat Meowing</span>
+                        <span class="btn-text">Generate Speech</span>
                         <span class="btn-loading">Generating...</span>
                     </button>
                 </div>
@@ -42,7 +42,7 @@
 
         <div class="audio-section">
             <div class="audio-player" id="audioPlayer" style="display: none;">
-                <h3>Generated Cat Meowing:</h3>
+                <h3>Generated Speech:</h3>
                 <audio controls id="audioElement">
                     Your browser does not support the audio element.
                 </audio>
@@ -64,4 +64,3 @@
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"4c6229722a6346bc8eb5cb0e5eae5d41","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
 </body>
 </html>
-
